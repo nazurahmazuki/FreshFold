@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Admin Dashboard">
+<title>Admin Dashboard | FreshFold Laundry</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"></head>
+<body data-page="admindash" data-base="../customer/" data-staff="login.html">
+<main>
+<section class="container pt-4 pb-3"><div class="d-flex justify-content-between align-items-start mb-4"><div><h1 class="h3 fw-bold mb-1">Admin Dashboard</h1><p class="small text-secondary mb-0">Manage customer bookings and update order status.</p></div><button class="btn btn-outline-dark btn-sm" id="out" type="button">LOG OUT</button></div>
+<div class="row g-3 mb-4">
+<div class="col-md-4"><div class="card bg-body-secondary border-0"><div class="card-body"><div class="small text-secondary">New bookings</div><div class="h3 mb-0" id="s1">0</div></div></div></div>
+<div class="col-md-4"><div class="card bg-body-secondary border-0"><div class="card-body"><div class="small text-secondary">In progress</div><div class="h3 mb-0" id="s2">0</div></div></div></div>
+<div class="col-md-4"><div class="card bg-body-secondary border-0"><div class="card-body"><div class="small text-secondary">Ready for pickup / delivery</div><div class="h3 mb-0" id="s3">0</div></div></div></div></div>
+<div class="d-flex flex-wrap gap-2 justify-content-between mb-3"><div class="btn-group" role="group" aria-label="Section"><button class="btn btn-dark" id="t1" type="button">Customer Bookings</button><button class="btn btn-outline-dark" id="t2" type="button">Laundry Orders</button></div>
+<div class="d-flex gap-2"><input id="q" class="form-control form-control-sm" placeholder="Search order number" aria-label="Search order number"><select id="fs" class="form-select form-select-sm" aria-label="Filter by status"><option value="">All status</option><option>Received</option><option>Washing</option><option>Ready</option><option>Delivered</option></select></div></div>
+<div class="table-responsive"><table class="table table-striped table-bordered align-middle small"><thead class="table-dark"><tr><th scope="col">Order No.</th><th scope="col">Customer</th><th scope="col">Service</th><th scope="col">Collection</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="small text-secondary" id="cnt"></p>
+<div class="card bg-body-secondary border-0 mt-4"><div class="card-body"><h2 class="h6 mb-3">Update Order Status</h2><div class="row g-3 align-items-end">
+<div class="col-md-4"><label class="form-label small fw-semibold" for="on">Order number</label><input id="on" class="form-control" placeholder="e.g. FF1001"></div>
+<div class="col-md-4"><label class="form-label small fw-semibold" for="ns">New status</label><select id="ns" class="form-select"><option>Received</option><option>Washing</option><option>Ready</option><option>Delivered</option></select></div>
+<div class="col-md-4"><button class="btn btn-dark w-100" id="up" type="button">UPDATE STATUS</button></div></div><div class="small mt-2" id="ok" role="status"></div></div></div></section>
+<div class="modal fade" id="md" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title h5" id="mt"></h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="mb"></div></div></div></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script><script src="js/layout.js"></script><script src="js/admin.js"></script>
+</body></html>
