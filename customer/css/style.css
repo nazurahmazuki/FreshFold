@@ -1,0 +1,209 @@
+:root {
+  --bs-primary: #0054c8;
+  --bs-primary-rgb: 0, 84, 200;
+  --bs-link-color: #0054c8;
+  --bs-link-color-rgb: 0, 84, 200;
+  --bs-link-hover-color: #003f9e;
+  --bs-secondary-bg: #eaf2ff;
+  --ff-primary: #0054c8;
+  --ff-primary-hover: #003f9e;
+  --ff-pale-blue: #d5e6ff;
+  --ff-soft: #edf4ff;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    Roboto,
+    Arial,
+    sans-serif;
+  color: #212529;
+}
+main {
+  flex: 1 0 auto;
+}
+footer {
+  margin-top: auto;
+}
+.btn-primary {
+  --bs-btn-bg: var(--ff-primary);
+  --bs-btn-border-color: var(--ff-primary);
+  --bs-btn-hover-bg: var(--ff-primary-hover);
+  --bs-btn-hover-border-color: var(--ff-primary-hover);
+  --bs-btn-active-bg: var(--ff-primary-hover);
+  --bs-btn-active-border-color: var(--ff-primary-hover);
+  --bs-btn-disabled-bg: var(--ff-primary);
+  --bs-btn-disabled-border-color: var(--ff-primary);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--ff-primary);
+  --bs-btn-border-color: var(--ff-primary);
+  --bs-btn-hover-bg: var(--ff-primary);
+  --bs-btn-hover-border-color: var(--ff-primary);
+  --bs-btn-active-bg: var(--ff-primary-hover);
+  --bs-btn-active-border-color: var(--ff-primary-hover);
+}
+.btn-dark {
+  --bs-btn-bg: var(--ff-primary);
+  --bs-btn-border-color: var(--ff-primary);
+  --bs-btn-hover-bg: var(--ff-primary-hover);
+  --bs-btn-hover-border-color: var(--ff-primary-hover);
+  --bs-btn-active-bg: var(--ff-primary-hover);
+  --bs-btn-active-border-color: var(--ff-primary-hover);
+}
+.btn {
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.site-nav {
+  background-color: var(--ff-pale-blue) !important;
+}
+.site-nav .navbar-nav {
+  padding: 0.35rem 0.75rem;
+  border-radius: 50rem;
+  background: #fff;
+}
+.site-nav .nav-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--ff-primary);
+  transition: color 0.2s ease;
+}
+.site-nav .nav-link.active {
+  color: var(--ff-primary-hover);
+  background: var(--ff-soft);
+  border-radius: 50rem;
+}
+.page-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+}
+.page-sub {
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-bottom: 2.5rem;
+}
+.card-lift {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.1);
+}
+.band {
+  background: var(--ff-soft);
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+}
+.gallery figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.6rem;
+  margin: 0;
+  border: 1px solid #dee2e6;
+}
+.gallery img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.gallery figure:hover img {
+  transform: scale(1.08);
+}
+.gallery figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.5rem 0.75rem;
+  background: rgba(0, 84, 200, 0.9);
+  color: #fff;
+  font-size: 0.85rem;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+.gallery figure:hover figcaption,
+.gallery figure:focus-within figcaption {
+  transform: translateY(0);
+}
+.stepper {
+  display: flex;
+  max-width: 520px;
+  margin: 2.5rem auto;
+}
+.stepper .st {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6c757d;
+}
+.stepper .st:before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  right: 50%;
+  width: 100%;
+  height: 4px;
+  background: #dee2e6;
+}
+.stepper .st:first-child:before {
+  display: none;
+}
+.stepper .st.done {
+  color: #212529;
+}
+.stepper .st.done:before {
+  background: var(--bs-primary);
+}
+.stepper .dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #dee2e6;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 8px;
+  position: relative;
+  z-index: 1;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+.stepper .st.done .dot {
+  background: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #fff;
+}
+.sym {
+  font-size: 2rem;
+  color: var(--bs-primary);
+}
+.map-frame {
+  min-height: 300px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
